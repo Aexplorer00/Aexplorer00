@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Senior SRE — AWS, Kubernetes, Terraform, Observability">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#12233f"/>
+      <stop offset="1" stop-color="#1b2a4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .title { font: 700 64px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f0f6fc; letter-spacing: 1px; }
+      .sub { font: 500 25px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9fb3c8; letter-spacing: 3px; }
+      .card-t { font: 700 21px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .card-s { font: 500 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .mono { font: 600 16px Consolas, 'Courier New', monospace; fill: #7ee787; }
+      @keyframes floatA { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+      @keyframes floatB { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+      @keyframes floatC { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      .fa { animation: floatA 5s ease-in-out infinite; }
+      .fb { animation: floatB 6.5s ease-in-out infinite; }
+      .fc { animation: floatC 4.2s ease-in-out infinite; }
+      .dot { animation: pulse 1.8s ease-in-out infinite; }
+      .flow { stroke-dasharray: 7 7; animation: dash 1.6s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1080" cy="30" r="190" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="90" cy="310" r="170" fill="#818cf8" opacity="0.10"/>
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- connecting flow lines -->
+  <path class="flow" d="M640 108 C 740 70, 830 78, 905 96" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.55"/>
+  <path class="flow" d="M660 205 C 770 240, 880 235, 965 205" fill="none" stroke="#34d399" stroke-width="2" opacity="0.5"/>
+  <path class="flow" d="M905 140 C 940 165, 955 180, 970 198" fill="none" stroke="#818cf8" stroke-width="2" opacity="0.5"/>
+
+  <!-- headline -->
+  <text x="64" y="128" class="title">Senior SRE</text>
+  <rect x="66" y="148" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="196" class="sub">AWS · KUBERNETES · TERRAFORM</text>
+  <text x="64" y="232" class="sub">OBSERVABILITY · AUTOMATION</text>
+  <text x="64" y="278" class="mono">$ kubectl get pods -A  →  all systems healthy</text>
+
+  <!-- floating card: EKS -->
+  <g class="fa" filter="url(#shadow)">
+    <rect x="880" y="52" width="250" height="92" rx="16" fill="#161b22" fill-opacity="0.92" stroke="#30363d"/>
+    <circle class="dot" cx="908" cy="82" r="7" fill="#34d399"/>
+    <text x="928" y="90" class="card-t">EKS Cluster</text>
+    <text x="908" y="120" class="card-s">nodes ready · pods healthy</text>
+  </g>
+
+  <!-- floating card: Terraform -->
+  <g class="fb" filter="url(#shadow)">
+    <rect x="700" y="150" width="240" height="92" rx="16" fill="#161b22" fill-opacity="0.92" stroke="#30363d"/>
+    <circle class="dot" cx="728" cy="180" r="7" fill="#818cf8"/>
+    <text x="748" y="188" class="card-t">Terraform</text>
+    <text x="728" y="218" class="card-s">plan clean · zero drift</text>
+  </g>
+
+  <!-- floating card: SLO -->
+  <g class="fc" filter="url(#shadow)">
+    <rect x="950" y="196" width="205" height="84" rx="16" fill="#161b22" fill-opacity="0.92" stroke="#30363d"/>
+    <circle class="dot" cx="976" cy="224" r="7" fill="#38bdf8"/>
+    <text x="996" y="232" class="card-t">SLO 99.95%</text>
+    <text x="976" y="258" class="card-s">error budget healthy</text>
+  </g>
+</svg>
