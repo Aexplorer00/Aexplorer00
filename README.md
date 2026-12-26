@@ -1,4 +1,6 @@
-# Senior Site Reliability Engineer — I keep production systems reliable, observable, and automated.
+<p align="center"><img src="./assets/banner.svg" alt="Senior SRE — AWS, Kubernetes, Terraform, Observability" width="100%"/></p>
+
+**I keep production systems reliable, observable, and automated.**
 
 - ☁️ **Cloud:** AWS (primary), Azure — EKS/AKS, ECS, Lambda, RDS, ALB, Route 53
 - ☸️ **Containers & GitOps:** Kubernetes, Docker, Helm, ArgoCD
